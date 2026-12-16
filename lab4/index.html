@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Todo App</h1>
+
+        <form id="taskForm">
+            <input id="taskInput" placeholder="What needs doing?" required>
+            <button type="submit">Add</button>
+        </form>
+
+        <div class="toolbar">
+            <small>Double-click a task to edit.</small>
+            <div>
+                <button data-filter="all" class="active">All</button>
+                <button data-filter="active">Active</button>
+                <button data-filter="completed">Completed</button>
+            </div>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <div class="footer">
+            <span id="count">0 items left</span>
+            <div>
+                <button id="clearCompleted">Clear completed</button>
+                <button id="clearAll">Clear all</button>
+            </div>
+        </div>
+
+        <p class="student">Ali Alaa Ayad - 23p0296</p>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

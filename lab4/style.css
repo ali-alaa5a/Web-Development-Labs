@@ -1,0 +1,102 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eef1fa;
+    font-family: Arial, sans-serif;
+    color: #243b55;
+}
+
+.container {
+    width: 600px;
+    max-width: 95%;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px #d5dbe8;
+}
+
+h1 {
+    margin-top: 0;
+}
+
+form {
+    display: flex;
+    gap: 8px;
+}
+
+#taskInput {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #eef1f6;
+    color: #243b55;
+}
+
+form button, button.active {
+    background: #3478ed;
+    color: white;
+}
+
+.toolbar, .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 18px;
+    gap: 10px;
+}
+
+small, #count {
+    color: #777;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 5px;
+    border-bottom: 1px solid #eee;
+}
+
+li span {
+    flex: 1;
+    cursor: pointer;
+}
+
+li.completed span {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.delete {
+    color: #c0392b;
+}
+
+.student {
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    margin-top: 25px;
+}
